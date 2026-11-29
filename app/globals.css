@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-paper font-body text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-marigold; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-base font-semibold transition-colors; }
+  .btn-primary { @apply bg-marigold text-forest-dark hover:bg-marigold-dark hover:text-white; }
+  .btn-outline { @apply border-2 border-white/70 text-white hover:bg-white hover:text-forest; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 md:px-8; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-rise { animation: rise .9s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+}
