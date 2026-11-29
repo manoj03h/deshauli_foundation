@@ -15,6 +15,8 @@ export default function Hero() {
           <h1 className="text-4xl leading-tight md:text-6xl md:leading-[1.15]">
             {site.tagline}।<br />
             हर गाँव में उम्मीद की रोशनी।
+            <br />
+            Deshauli Foundation
           </h1>
           <p className="mt-6 max-w-xl text-lg text-white/85">{site.description}</p>
           <div className="mt-9 flex flex-wrap gap-4">
