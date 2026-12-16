@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-df-body font-sans antialiased selection:bg-df-sage/25 selection:text-df-deep;
+  }
+}
+
+@layer components {
+  .editorial-container {
+    @apply mx-auto w-full max-w-editorial px-6;
+  }
+
+  .wide-container {
+    @apply mx-auto w-full max-w-wide px-6;
+  }
+
+  .section-heading {
+    @apply font-condensed text-3xl md:text-[2.15rem] font-bold uppercase tracking-wider text-df-sage leading-tight;
+  }
+
+  .dashed-divider {
+    @apply mx-auto w-full max-w-editorial px-6;
+  }
+
+  .dashed-divider hr {
+    @apply border-0 border-t border-dashed border-df-terracotta/85;
+  }
+}

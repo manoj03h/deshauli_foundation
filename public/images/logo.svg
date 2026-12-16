@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="dfLogoTitle">
+  <title id="dfLogoTitle">Deshauli Foundation Official Emblem</title>
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="120" cy="120" r="110" />
+    </clipPath>
+  </defs>
+  <!-- Outer dark circle seal -->
+  <circle cx="120" cy="120" r="116" fill="#141414" stroke="#4A6336" stroke-width="4" />
+  <circle cx="120" cy="120" r="108" fill="#ffffff" />
+
+  <g clip-path="url(#circleClip)">
+    <!-- Subtle sky halo -->
+    <circle cx="120" cy="95" r="78" fill="#F5F8F2" />
+
+    <!-- Flying reddish-brown birds upper right -->
+    <path d="M164 62 Q171 54 178 60 Q183 53 190 59 Q182 62 178 66 Q172 62 164 62 Z" fill="#B8292F" />
+    <path d="M148 76 Q153 70 158 75 Q162 69 168 74 Q161 76 158 79 Q153 76 148 76 Z" fill="#9E3B2E" />
+
+    <!-- Three sacred grove trees (Sal / Mahua canopy) -->
+    <!-- Left tree -->
+    <rect x="64" y="96" width="6" height="36" rx="2" fill="#4A3525" />
+    <circle cx="67" cy="84" r="21" fill="#4A6336" />
+    <circle cx="57" cy="92" r="14" fill="#6F9451" />
+    <circle cx="77" cy="91" r="14" fill="#5B7E41" />
+
+    <!-- Center taller sacred tree -->
+    <rect x="116" y="78" width="8" height="52" rx="2" fill="#4A3525" />
+    <circle cx="120" cy="64" r="28" fill="#3D562C" />
+    <circle cx="103" cy="76" r="18" fill="#6F9451" />
+    <circle cx="137" cy="76" r="18" fill="#5A7D3F" />
+    <circle cx="120" cy="54" r="17" fill="#7EA55D" />
+
+    <!-- Right tree -->
+    <rect x="169" y="98" width="6" height="34" rx="2" fill="#4A3525" />
+    <circle cx="172" cy="86" r="20" fill="#4A6336" />
+    <circle cx="162" cy="94" r="13" fill="#6F9451" />
+    <circle cx="182" cy="93" r="13" fill="#5B7E41" />
+
+    <!-- Curved green hill -->
+    <path d="M10 142 Q120 105 230 142 L230 165 L10 165 Z" fill="#6F9451" />
+    <path d="M10 148 Q120 116 230 148 L230 165 L10 165 Z" fill="#4A6336" opacity="0.45" />
+
+    <!-- White base band for serif text inside circle -->
+    <rect x="10" y="148" width="220" height="84" fill="#ffffff" />
+
+    <!-- Serif wordmark inside seal -->
+    <text x="120" y="174" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="22" letter-spacing="0.4">
+      <tspan fill="#B8292F">Deshauli</tspan>
+    </text>
+    <text x="120" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="18" letter-spacing="0.5">
+      <tspan fill="#4A6336">Foundation</tspan>
+    </text>
+    <!-- Crimson underline -->
+    <line x1="62" y1="203" x2="178" y2="203" stroke="#B8292F" stroke-width="2.5" stroke-linecap="round" />
+    <text x="120" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.2" fill="#4A4846">EST. 2018 • JHARKHAND</text>
+  </g>
+</svg>
